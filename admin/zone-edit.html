@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modifier une zone</title>
+    <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+
+    <!-- Menu  -->
+    <nav class="mondoukpe-nav">
+        <a href="profil.html">Profil</a>
+        <a href="categories.html">Categories</a>
+        <a href="produits.html">Produits</a>
+        <a href="clients.html">Clients</a>
+        <a href="zones.html">Zones de livraison</a>
+    </nav>
+
+    <!-- Contenu principal -->
+    <div class="mondoukpe-container">
+        <h1 class="mondoukpe-titre">Modifier une zone</h1>
+
+        <!-- Formulaire modification -->
+        <form action="zones.html" class="mondoukpe-zone-form">
+            
+            <div class="mondoukpe-form-groupe">
+                <label>Nom de la zone</label>
+                <input type="text" value="Zone Nord">
+            </div>
+
+            <div class="mondoukpe-form-groupe">
+                <label>Ville</label>
+                <input type="text" value="Cotonou">
+            </div>
+
+            <div class="mondoukpe-form-groupe">
+                <label>Prix de livraison (FCFA)</label>
+                <input type="number" value="1500">
+            </div>
+
+            <div class="mondoukpe-form-groupe">
+                <label>Delai de livraison</label>
+                <input type="text" value="2-3 jours">
+            </div>
+
+            <button type="submit" class="mondoukpe-btn-save">Enregistrer</button>
+            <a href="zones.html" class="mondoukpe-btn-cancel">Annuler</a>
+
+        </form>
+    </div>
+
+</body>
+</html>
